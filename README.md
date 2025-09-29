@@ -29,9 +29,7 @@ The project explores the detection of **floating aquaculture cages** using **fre
 
 ## 📊 Main Results
 
-<p align="center">
-  <img src="results/figures/example_predictions.png" alt="Predictions Example" width="70%"/>
-</p>
+
 
 | Model   | Images | Epochs | Batch | mAP50 (val) | Precision | Recall |
 |---------|--------|--------|-------|-------------|-----------|--------|
