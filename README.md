@@ -1,4 +1,4 @@
-<h1 align="center">🐟 Detection of Floating Trout Farming Cages in Lake Titicaca</h1>
+<h1 align="center"> Detection of Floating Trout Farming Cages in Lake Titicaca</h1>
 <h3 align="center">Using Sentinel-2 Imagery & YOLO Deep Learning Models</h3>
 
 <p align="center">
