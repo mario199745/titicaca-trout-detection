@@ -1,34 +1,49 @@
-🐟 Detection of Floating Trout Farming Cages in Lake Titicaca using Sentinel-2 & YOLO
-📌 Overview
+<h1 align="center">🐟 Detection of Floating Trout Farming Cages in Lake Titicaca</h1>
+<h3 align="center">Using Sentinel-2 Imagery & YOLO Deep Learning Models</h3>
 
-This repository contains the workflow and experiments for the article:
-"Detection of Floating Trout Farming Cages in the Bays of Juli and Pomata, Lake Titicaca (Peru), Using Sentinel-2 Imagery".
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10-blue" alt="Python"/>
+  <img src="https://img.shields.io/badge/YOLO-v8%20|%20v11%20|%20v12-green" alt="YOLO"/>
+  <img src="https://img.shields.io/badge/Satellite-Sentinel--2-orange" alt="Sentinel-2"/>
+  <img src="https://img.shields.io/badge/License-MIT-lightgrey" alt="License"/>
+</p>
 
-The goal is to detect floating aquaculture cages in high-Andean ecosystems using Sentinel-2 imagery (10 m) and YOLO deep learning models.
+---
 
-🚀 Key Features
+## 📌 Overview
+This repository accompanies the article:  
+**"Detection of Floating Trout Farming Cages in the Bays of Juli and Pomata, Lake Titicaca (Peru), Using Sentinel-2 Imagery"**.  
 
-Preprocessing pipeline for Sentinel-2 imagery (Google Earth Engine).
+The project explores the detection of **floating aquaculture cages** using **free satellite imagery (Sentinel-2)** and **YOLO object detection models**.
 
-Collaborative annotation with Label Studio (YOLO format).
+---
 
-Dataset tiling, augmentation, and Bayesian optimization with Optuna.
+## 🚀 Key Features
+- 🌍 Sentinel-2 preprocessing pipeline (Google Earth Engine).  
+- 📝 Collaborative annotation with **Label Studio**.  
+- 🔧 Dataset tiling, augmentation, and hyperparameter tuning with **Optuna**.  
+- 🤖 Training with **YOLOv8, YOLO11, and YOLO12**.  
+- 📊 Reproducible metrics (precision, recall, mAP).  
 
-Experiments with YOLOv8, YOLO11, and YOLO12.
+---
 
-Reproducible results with precision, recall, and mAP metrics.
+## 📊 Main Results
 
-📊 Main Results
+<p align="center">
+  <img src="results/figures/example_predictions.png" alt="Predictions Example" width="70%"/>
+</p>
 
-Best model: YOLOv8m (300 epochs, batch=24)
+| Model   | Images | Epochs | Batch | mAP50 (val) | Precision | Recall |
+|---------|--------|--------|-------|-------------|-----------|--------|
+| YOLOv8m | 233    | 300    | 24    | **0.5453**  | 0.61      | 0.53   |
+| YOLO11L | 233    | 150    | 16    | 0.5373      | 0.59      | 0.51   |
+| YOLO12L | 233    | 150    | 16    | 0.5268      | 0.59      | 0.49   |
 
-Validation mAP50 ≈ 0.5453
+---
 
-Balanced precision (0.61) and recall (0.53)
-
-Limitation: Sentinel-2 spatial resolution (10 m/pixel)
-📂 Repository Structure
-data/          # Sentinel-2 ROIs, processed mosaics, and labels
-notebooks/     # Jupyter notebooks for preprocessing, training, evaluation
-results/       # Figures, tables, and experimental outputs
+## 📂 Repository Structure
+```bash
+data/          # Sentinel-2 mosaics & labels
+notebooks/     # Preprocessing, training, evaluation
+results/       # Figures, tables, metrics
 README.md      # Project documentation
